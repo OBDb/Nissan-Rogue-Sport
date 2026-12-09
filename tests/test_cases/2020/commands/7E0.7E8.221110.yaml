@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221110
+test_cases:
+- expected_values:
+    RSPORT_EVAP_PURGE_DUTY: 0
+  response: '7E80462111000'
+- expected_values:
+    RSPORT_EVAP_PURGE_DUTY: 95
+  response: 7E804621110BE

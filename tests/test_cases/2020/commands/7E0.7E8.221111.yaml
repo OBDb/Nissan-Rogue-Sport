@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221111
+test_cases:
+- expected_values:
+    RSPORT_FUEL_T_7E0: 17
+  response: '7E80462111143'
+- expected_values:
+    RSPORT_FUEL_T_7E0: 18
+  response: '7E80462111144'
+- expected_values:
+    RSPORT_FUEL_T_7E0: 21
+  response: '7E80462111147'

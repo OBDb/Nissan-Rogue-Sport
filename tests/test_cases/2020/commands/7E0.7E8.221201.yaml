@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221201
+test_cases:
+- expected_values:
+    RSPORT_CURRENT_RPM: 662.5
+  response: '7E8056212010035'
+- expected_values:
+    RSPORT_CURRENT_RPM: 687.5
+  response: '7E8056212010037'
+- expected_values:
+    RSPORT_CURRENT_RPM: 700
+  response: '7E8056212010038'
+- expected_values:
+    RSPORT_CURRENT_RPM: 850
+  response: '7E8056212010044'
+- expected_values:
+    RSPORT_CURRENT_RPM: 1112.5
+  response: '7E8056212010059'
+- expected_values:
+    RSPORT_CURRENT_RPM: 1200
+  response: '7E8056212010060'
+- expected_values:
+    RSPORT_CURRENT_RPM: 1450
+  response: '7E8056212010074'

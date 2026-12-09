@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221209
+test_cases:
+- expected_values:
+    RSPORT_MAF: 1.93
+  response: 7E80562120900C1
+- expected_values:
+    RSPORT_MAF: 2.06
+  response: 7E80562120900CE
+- expected_values:
+    RSPORT_MAF: 2.24
+  response: 7E80562120900E0
