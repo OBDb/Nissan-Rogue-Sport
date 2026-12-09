@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221123
+test_cases:
+- expected_values:
+    RSPORT_F_RAT_ADJ: -8
+  response: 7E8046211235C
+- expected_values:
+    RSPORT_F_RAT_ADJ: 11
+  response: 7E8046211236F

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221103|din=C0,dout=81
+test_cases:
+- expected_values:
+    RSPORT_VPWR_ECM: 12.56
+  response: 7E8046211039D
+- expected_values:
+    RSPORT_VPWR_ECM: 14.24
+  response: 7E804621103B2
