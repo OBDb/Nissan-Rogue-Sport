@@ -233,5 +233,6 @@ unsupported_commands_by_ecu:
   - 79B.7BB.210C
   "7E0":
   - 7E0.7E8.221266:RSPORT_VVT_EOT
+  - 7E0.7E8.222C04:RSPORT_GEARBOX_RAT
   "7E1":
   - 7E1.7E9.22110B|din=C0,dout=81:RSPORT_TCM_PRI_P
