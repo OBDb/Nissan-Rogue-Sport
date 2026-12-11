@@ -168,6 +168,7 @@ supported_commands_by_ecu:
   - 0145:TP_R
   - 0147:TP_B
   - 0151:FUEL_TYP
+  - 7E1.7E9.2103|din=C0,dout=81:RSPORT_TRANS_ATF
   - 7E1.7E9.221101|din=C0,dout=81:RSPORT_TCM_VSS_SENS
   - 7E1.7E9.221102|din=C0,dout=81:RSPORT_TCM_VSS_EST
   - 7E1.7E9.221103|din=C0,dout=81:RSPORT_TCM_VSS
