@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22113C
+test_cases:
+- expected_values:
+    RSPORT_IGN_ADVANCE: 23
+  response: 7E80462113C59
+- expected_values:
+    RSPORT_IGN_ADVANCE: 19
+  response: 7E80462113C5D
+- expected_values:
+    RSPORT_IGN_ADVANCE: 18
+  response: 7E80462113C5E
+- expected_values:
+    RSPORT_IGN_ADVANCE: 13
+  response: 7E80462113C63
+- expected_values:
+    RSPORT_IGN_ADVANCE: 11
+  response: 7E80462113C65
+- expected_values:
+    RSPORT_IGN_ADVANCE: 6
+  response: 7E80462113C6A
+- expected_values:
+    RSPORT_IGN_ADVANCE: 2
+  response: 7E80462113C6E
+- expected_values:
+    RSPORT_IGN_ADVANCE: 0
+  response: 7E80462113C70
+- expected_values:
+    RSPORT_IGN_ADVANCE: -1
+  response: 7E80462113C71
