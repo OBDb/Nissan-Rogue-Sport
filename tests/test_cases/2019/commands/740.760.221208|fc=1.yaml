@@ -1,0 +1,5 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    RSPORT_ABS_STEER_ANG: -1
+  response: 76005621208FFF6
