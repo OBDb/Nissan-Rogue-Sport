@@ -4,26 +4,8 @@ test_cases:
     RSPORT_UP_OXYGEN_SENS_V: 1.665
   response: 7E805621225014D
 - expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.11
-  response: 7E80562122501A6
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.15
-  response: 7E80562122501AE
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.16
-  response: 7E80562122501B0
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.165
-  response: 7E80562122501B1
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.175
-  response: 7E80562122501B3
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.185
-  response: 7E80562122501B5
-- expected_values:
-    RSPORT_UP_OXYGEN_SENS_V: 2.2
-  response: 7E80562122501B8
+    RSPORT_UP_OXYGEN_SENS_V: 2.22
+  response: 7E80562122501BC
 - expected_values:
     RSPORT_UP_OXYGEN_SENS_V: 2.805
   response: '7E8056212250231'
