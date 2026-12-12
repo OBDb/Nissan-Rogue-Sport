@@ -1,5 +1,32 @@
 command_id: 740.760.221208|fc=1
 test_cases:
 - expected_values:
+    RSPORT_ABS_STEER_ANG: 1.5
+  response: 76005621208000F
+- expected_values:
+    RSPORT_ABS_STEER_ANG: 3.4
+  response: '760056212080022'
+- expected_values:
+    RSPORT_ABS_STEER_ANG: 4.6
+  response: 76005621208002E
+- expected_values:
+    RSPORT_ABS_STEER_ANG: 4.7
+  response: 76005621208002F
+- expected_values:
+    RSPORT_ABS_STEER_ANG: 169
+  response: 76005621208069A
+- expected_values:
+    RSPORT_ABS_STEER_ANG: 246.8
+  response: 7600562120809A4
+- expected_values:
+    RSPORT_ABS_STEER_ANG: -255.3
+  response: 76005621208F607
+- expected_values:
+    RSPORT_ABS_STEER_ANG: -1.1
+  response: 76005621208FFF5
+- expected_values:
     RSPORT_ABS_STEER_ANG: -1
   response: 76005621208FFF6
+- expected_values:
+    RSPORT_ABS_STEER_ANG: -0.9
+  response: 76005621208FFF7
