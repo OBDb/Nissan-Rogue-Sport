@@ -7,5 +7,5 @@ test_cases:
     RSPORT_TP_RL: 27.75
   response: 778046202046F
 - expected_values:
-    RSPORT_TP_RL: 36.75
-  response: '7780462020493'
+    RSPORT_TP_RL: 63.75
+  response: 77804620204FF

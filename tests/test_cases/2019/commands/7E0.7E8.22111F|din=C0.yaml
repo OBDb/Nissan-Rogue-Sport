@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22111F|din=C0
 test_cases:
 - expected_values:
-    RSPORT_VARIABLE_VLV_TIM_OIL_T: 18
-  response: 7E80462111F44
+    RSPORT_VARIABLE_VLV_TIM_OIL_T: 16
+  response: 7E80462111F42
 - expected_values:
     RSPORT_VARIABLE_VLV_TIM_OIL_T: 101
   response: 7E80462111F97
