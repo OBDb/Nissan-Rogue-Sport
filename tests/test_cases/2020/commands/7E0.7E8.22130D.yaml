@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.22130D
+test_cases:
+- expected_values:
+    RSPORT_BRAKE_SWITCH_NUMBER_1: 1
+    RSPORT_BRAKE_SWITCH_NUMBER_2: 0
+  response: 7E80562130D103F
+- expected_values:
+    RSPORT_BRAKE_SWITCH_NUMBER_1: 0
+    RSPORT_BRAKE_SWITCH_NUMBER_2: 1
+  response: 7E80562130D203F
